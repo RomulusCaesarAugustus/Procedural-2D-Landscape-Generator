@@ -1,0 +1,34 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "C/C++: gcc.exe build active file",
+			"command": "C:\\mingw64\\bin\\gcc.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-IG:\\ProgrammingProjects\\CProg\\datastructs_lib\\include",
+				"-IC:\\SDL3-3.4.8\\x86_64-w64-mingw32\\include",
+				"-IC:\\SDL3_IMAGE\\x86_64-w64-mingw32\\include",
+				"-Iinclude",
+				"${workspaceFolder}\\src\\*.c",
+				"-LG:\\ProgrammingProjects\\CProg\\datastructs_lib\\build\\lib",
+				"-LC:\\SDL3-3.4.8\\x86_64-w64-mingw32\\lib",
+				"-LC:\\SDL3_IMAGE\\x86_64-w64-mingw32\\lib",
+				"-lSDL3",
+				"-lSDL3_image",
+				"-ldatastructs",
+				"-o",
+				"${workspaceFolder}\\build\\terrain.exe"
+			],
+			"options": {
+				"cwd": "${fileDirname}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build",
+			"detail": "compiler: C:\\mingw64\\bin\\gcc.exe"
+		}
+	]
+}
